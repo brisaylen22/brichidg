@@ -1141,6 +1141,14 @@ header {
     transform: translateY(0);
 }
 
+.experiencia {
+padding-top: 60px;
+}
+
+.experiencia h3 {
+color:#F72B2B;
+}
+
 .encabezado nav a {
     width: 100%;
     text-align: left;
